@@ -158,8 +158,18 @@ export default function Site({ locale }: { locale: Locale }) {
             <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {rest.map((p, i) => (
                 <article key={p.name} className="reveal flex flex-col overflow-hidden rounded-2xl border border-line bg-surface">
-                  <div className="aspect-[16/9] border-b border-line bg-bg/60">
-                    <ProjectVisual kind={visuals[i]} seed={i} />
+                  <div className="relative aspect-[16/9] overflow-hidden border-b border-line bg-bg/60">
+                    {p.image ? (
+                      <Image
+                        src={p.image}
+                        alt={locale === "en" ? `Anonymized screenshot — ${p.label}` : `Captura anonimizada — ${p.label}`}
+                        fill
+                        sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw"
+                        className="object-cover object-top"
+                      />
+                    ) : (
+                      <ProjectVisual kind={visuals[i]} seed={i} />
+                    )}
                   </div>
                   <div className="flex flex-1 flex-col p-6">
                     <span

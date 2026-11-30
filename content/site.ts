@@ -20,6 +20,7 @@ type Project = {
   points: string[];
   stack: string[];
   link?: { href: string; text: string };
+  image?: string;
 };
 
 export type SiteContent = {
@@ -139,6 +140,7 @@ const en: SiteContent = {
       {
         kind: "client",
         name: "Psychology clinic",
+        image: "/work/clinica-psicologia.webp",
         label: "Website redesign + appointments dashboard",
         summary:
           "Redesign of a psychology clinic's website with online booking, analytics and cookie consent, plus a private dashboard built on their booking system's API.",
@@ -148,6 +150,7 @@ const en: SiteContent = {
       {
         kind: "client",
         name: "Tours & transport company",
+        image: "/work/tours-transporte.webp",
         label: "Cinematic bilingual website",
         summary:
           "A cinematic, bilingual website for a transport, car rental and tours company, with AI-assisted video scenes and calendar booking.",
@@ -157,6 +160,7 @@ const en: SiteContent = {
       {
         kind: "client",
         name: "Cleaning company (US & CR)",
+        image: "/work/limpieza.webp",
         label: "Bilingual website + sales material",
         summary: "A bilingual website for a cleaning company operating in Miami and Costa Rica, plus brochures and a sales presentation.",
         points: ["EN/ES site on their own domain", "Print brochures and pitch deck", "Mobile-first and fast on slow networks"],
@@ -165,6 +169,7 @@ const en: SiteContent = {
       {
         kind: "client",
         name: "Medical aesthetics clinic",
+        image: "/work/clinica-estetica.webp",
         label: "Website + business audit",
         summary: "Website design options and a business audit for a medical aesthetics clinic; the chosen version is live.",
         points: ["Several design directions to choose from", "Audit with concrete improvement points", "Live on Firebase Hosting with its own domain"],
@@ -312,6 +317,7 @@ const es: SiteContent = {
       {
         kind: "client",
         name: "Clínica de psicología",
+        image: "/work/clinica-psicologia.webp",
         label: "Rediseño web + panel de citas",
         summary:
           "Rediseño de la web de una clínica de psicología con agenda en línea, analítica y aviso de cookies, más un panel privado construido sobre la API de su sistema de citas.",
@@ -321,6 +327,7 @@ const es: SiteContent = {
       {
         kind: "client",
         name: "Empresa de tours y transporte",
+        image: "/work/tours-transporte.webp",
         label: "Web cinematográfica bilingüe",
         summary:
           "Una web cinematográfica y bilingüe para una empresa de transporte, alquiler de vehículos y tours, con escenas de video hechas con IA y reservas por calendario.",
@@ -330,6 +337,7 @@ const es: SiteContent = {
       {
         kind: "client",
         name: "Empresa de limpieza (EE. UU. y CR)",
+        image: "/work/limpieza.webp",
         label: "Web bilingüe + material de ventas",
         summary: "Una web bilingüe para una empresa de limpieza que opera en Miami y Costa Rica, más brochures y una presentación de ventas.",
         points: ["Web ES/EN en su propio dominio", "Brochures impresos y presentación", "Pensada primero para celular y rápida con red lenta"],
@@ -338,6 +346,7 @@ const es: SiteContent = {
       {
         kind: "client",
         name: "Clínica médico estética",
+        image: "/work/clinica-estetica.webp",
         label: "Web + auditoría de negocio",
         summary: "Propuestas de diseño web y una auditoría de negocio para una clínica médico estética; la versión elegida está publicada.",
         points: ["Varias direcciones de diseño para elegir", "Auditoría con puntos de mejora concretos", "Publicada en Firebase Hosting con su dominio"],
