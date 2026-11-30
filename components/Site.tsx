@@ -48,7 +48,7 @@ export default function Site({ locale }: { locale: Locale }) {
                 {c.hero.status}
               </p>
               <p className="mb-4 font-mono text-xs uppercase tracking-[0.18em] text-muted">{c.hero.eyebrow}</p>
-              <h1 className="font-display text-[2.2rem] font-semibold [overflow-wrap:anywhere] min-[400px]:text-[2.6rem] leading-[1.02] tracking-tight sm:text-6xl lg:text-[4.4rem]">
+              <h1 className="font-display text-[1.85rem] font-semibold [overflow-wrap:break-word] min-[360px]:text-[2.2rem] min-[400px]:text-[2.6rem] leading-[1.02] tracking-tight sm:text-6xl lg:text-[4.4rem]">
                 {c.hero.title} <span className="text-accent">{c.hero.titleAccent}</span>
               </h1>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">{c.hero.lead}</p>
